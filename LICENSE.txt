@@ -1,0 +1,41 @@
+Warframe 傷害計算器（warframe-damage-calc）
+Copyright © 2026 warframe-damage-calc 作者。保留所有權利。
+
+一、程式碼
+本網站的程式碼、介面設計與文件為作者所有，沒有以任何開源授權釋出。
+你可以透過瀏覽器正常使用本網站；除著作權法允許的情形外，未經作者書面同意，
+不得重製、散布、改作、再授權，或用於其他產品與服務。
+程式碼放在公開的 GitHub repo，不代表作者授予 GitHub 服務條款以外的任何權利。
+
+二、不在上述範圍內的部分
+- data 目錄內的遊戲資料含有衍生自 WARFRAME Wiki 的內容，在作者可授權的範圍內
+  依 CC BY-NC-SA 3.0 提供：須標示來源、不得用於商業用途、以相同方式分享。
+  https://creativecommons.org/licenses/by-nc-sa/3.0/
+- 第三方元件與資料依各自的授權，見 THIRD_PARTY.txt。
+- Warframe 及其遊戲內文字、名稱的權利屬於 Digital Extremes Ltd.。
+  本網站為非官方的玩家工具，與 Digital Extremes 無關。
+
+三、免責聲明
+本網站依「現狀」提供，不保證計算結果與遊戲完全一致，作者不對使用結果負責。
+
+------------------------------------------------------------------------
+
+Copyright (c) 2026 the author of warframe-damage-calc. All rights reserved.
+
+1. Code. The source code, interface design and documentation of this site are
+   proprietary and are not released under any open-source license. You may use
+   the site normally through a web browser. Except as permitted by copyright law,
+   you may not reproduce, distribute, modify, sublicense or reuse them in other
+   products or services without the author's written permission. Hosting the files
+   in a public GitHub repository grants no rights beyond those required by the
+   GitHub Terms of Service.
+
+2. Not covered by the above. Game data in the "data" directory contains material
+   adapted from the WARFRAME Wiki and is provided, to the extent the author can
+   license it, under CC BY-NC-SA 3.0. Third-party components and data remain under
+   their own licenses; see THIRD_PARTY.txt. Warframe and its in-game text and names
+   belong to Digital Extremes Ltd. This is an unofficial fan-made tool that is not
+   affiliated with Digital Extremes.
+
+3. The site is provided "as is", without warranty of any kind. The author is not
+   liable for any claim or damages arising from its use.

@@ -1,0 +1,93 @@
+資料來源與第三方授權 / Data sources and third-party licenses
+
+本網站為非官方的玩家工具，與 Digital Extremes 無關。
+Warframe 及其遊戲內文字、名稱的權利屬於 Digital Extremes Ltd.。
+
+========================================================================
+資料來源
+========================================================================
+
+1. WARFRAME Wiki — https://wiki.warframe.com/
+   用途：武器攻擊模式、應感進化、陣營抗性、架式、技能數值、機制公式
+   授權：CC BY-NC-SA 3.0 — https://creativecommons.org/licenses/by-nc-sa/3.0/
+   作者：WARFRAME Wiki 的編輯者，各頁作者見該頁的編輯紀錄
+   修改：已轉換格式、只取計算需要的欄位，並修正部分數值
+   因此 data 目錄內的資料也依 CC BY-NC-SA 3.0 提供：標示來源、不得用於商業
+   用途、以相同方式分享。
+
+2. Digital Extremes 官方 Public Export — https://wiki.warframe.com/w/Public_Export
+   用途：MOD、賦能的數值與四種語言敘述；武器數值交叉比對；裂罅數值
+   權利：Digital Extremes Ltd.
+   連不到官方伺服器時，改由公開鏡像取得相同的檔案：
+   https://github.com/calamity-inc/warframe-public-export
+
+3. calamity-inc/warframe-public-export-plus
+   https://github.com/calamity-inc/warframe-public-export-plus
+   用途：敵人、部位倍率、裂罅詞條與拼接配方、語言字典
+   授權：MIT，全文見下方
+
+4. calamity-inc/warframe-languages-bin-data
+   https://github.com/calamity-inc/warframe-languages-bin-data
+   用途：應感詞條與部分物品的官方譯文
+   權利：該 repo 未標示授權；遊戲文字屬於 Digital Extremes Ltd.
+
+5. WFSim（docs/measurements）— https://github.com/magenie33/wfsim
+   用途：以其中的遊戲內實測讀數驗證計算結果
+   授權：CC BY-NC-SA 4.0，© WFSim 與各量測貢獻者
+   本專案沒有使用 WFSim 的程式碼或資料檔。
+
+6. calamity-inc/warframe-riven-info、browse.wf
+   https://github.com/calamity-inc/warframe-riven-info
+   https://browse.wf/rivencalc
+   用途：對照裂罅公式與真實裂罅的數值
+
+========================================================================
+MIT License — warframe-public-export-plus
+========================================================================
+
+Copyright (c) 2024-2026 Calamity, Inc.
+Copyright (c) 2026 AMelonInsideLemon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+MIT License — Preact
+========================================================================
+
+網站使用 Preact（https://preactjs.com/）。
+
+Copyright (c) 2015-present Jason Miller
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

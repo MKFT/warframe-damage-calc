@@ -1,0 +1,62 @@
+{
+ "builtAt": "2026-12-25T07:54:14.369Z",
+ "fetchedAt": "2026-12-25T07:27:30.335Z",
+ "version": "e9a1462c",
+ "sources": {
+  "wiki": {
+   "url": "https://wiki.warframe.com",
+   "license": "CC BY-NC-SA 3.0"
+  },
+  "pep": {
+   "url": "https://github.com/calamity-inc/warframe-public-export-plus",
+   "commit": "040fcc3e5ceb7ed5b59cd9b1d2207b5451c2b924",
+   "date": "2026-12-24T05:59:20Z"
+  },
+  "official": {
+   "url": "https://origin.warframe.com/PublicExport/",
+   "manifest": "0bb8a6fb80f6b96f"
+  },
+  "lang": {
+   "url": "https://github.com/calamity-inc/warframe-languages-bin-data",
+   "commit": "690550a77fc681f607a301a38ef8b2906ab54a2b",
+   "date": "2026-12-17T21:36:58Z",
+   "game": "45.0.5"
+  }
+ },
+ "counts": {
+  "weapons": 720,
+  "evolutions": 97,
+  "mods": 579,
+  "arcanes": 181,
+  "enemies": 1320,
+  "buffs": 237,
+  "stances": 114,
+  "kitguns": 1200
+ },
+ "hashes": {
+  "weapons": "e13ddbe3123a31e1",
+  "evo": "a06d14c44dbc24df",
+  "mods": "d0c4d660954d9424",
+  "arcanes": "f715b0a19fc6b245",
+  "rivens": "5222e56338b04ee8",
+  "enemies": "41c6eefd6516d55f",
+  "buffs": "f294e3e0441749aa",
+  "stances": "74e35792e0903780",
+  "kitguns": "43be37dd1aa1e0df",
+  "zaws": "f2037b4a41152a1a",
+  "i18n/tc": "dcfab0b06a9593f6",
+  "i18n/zh": "76ed49591c43806c",
+  "i18n/en": "8bb878240e50634f",
+  "i18n/ja": "0117e07385b4f5a2",
+  "i18n/ko": "09c78817640cfc82",
+  "i18n/de": "25a17c65203846bc",
+  "i18n/fr": "756d679238446e2b",
+  "i18n/es": "528c99b04584ba31",
+  "i18n/pt": "07326454374d388d",
+  "i18n/it": "4f91ef1a76da00b7",
+  "i18n/pl": "3562d4a6926ecaab",
+  "i18n/ru": "cb99ed5068e46c69",
+  "i18n/uk": "e171ef1baf1f2cd5",
+  "i18n/tr": "f4b8e5a9cb11a275"
+ }
+}
